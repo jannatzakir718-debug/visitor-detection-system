@@ -114,7 +114,7 @@ app.post("/detections", requireApiKey, upload.single("photo"), async (req, res) 
   const detection = {
     id,
     photoUrl: `${publicUrlFor(req)}/photos/${req.file.filename}`,
-    timestamp: new Date().toISOString(),
+    timestamp: new Date(Date.now() + (8 * 60 * 60 * 1000)).toISOString(),
     confidence: parseFloat(req.body.confidence) || 0,
     isManual: req.body.isManual === "true" || req.body.isManual === "1",
     deviceId: req.body.deviceId || "esp32-cam",

@@ -3,3 +3,9 @@ node_modules/
 uploads/*
 !uploads/.gitkeep
 detections.json
+uploads/
+build/
+.dart_tool/
+server_config.h
+google-services.json
+firebase_options.dart

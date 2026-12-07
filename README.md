@@ -251,3 +251,10 @@ Always use your own credentials and keep private configuration files out of GitH
 - Introduce live camera monitoring.
 - Add advanced detection analytics and reporting.
 - Improve offline functionality.
+## 🎥 Project Demonstration
+
+Watch my Visitor Detection System in action!
+
+▶️ [Watch the Full Project Demonstration on YouTube (https://youtu.be/jM9a80u96iw)
+
+The video demonstrates the complete hardware setup, ESP32-CAM person detection, and mobile application notifications when a visitor is detected.
